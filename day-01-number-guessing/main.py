@@ -22,4 +22,4 @@ while True:
         print("Too high!")
     else:
         print(f"You got it in {attempts} attempts!")
-        break
+        
